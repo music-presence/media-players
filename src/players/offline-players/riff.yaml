@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: riff
+name: Riff
+url: https://github.com/rootscripts/riff
+sources:
+  lin_mpris:
+    - service: chromium
+      identity: Riff
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1576455094944145438"
