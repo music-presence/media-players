@@ -8,6 +8,7 @@ sources:
     - JellyfinDesktop
   win_smtc:
     - JellyfinMediaPlayer.exe
+    - Jellyfin Desktop.exe
   mac_bundle:
     - tv.jellyfin.player
     - org.jellyfin.jellyfin-desktop
