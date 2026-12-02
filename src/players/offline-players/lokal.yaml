@@ -4,6 +4,8 @@ id: lokal
 name: Lokal
 url: https://github.com/lokal-music/lokal
 sources:
+  win_smtc:
+    - com.lokal.music
   lin_mpris:
     - service: chromium
       identity: Lokal
