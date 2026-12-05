@@ -6,6 +6,8 @@ url: https://github.com/rastuhacode/soundgrammy
 represents:
   - telegram
 sources:
+  win_smtc:
+    - com.soundgrammy.app
   mac_bundle:
     - com.soundgrammy.app
 attributes:
