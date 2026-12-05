@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: nemesis
+name: Nemesis
+url: https://github.com/aevahonin/Nemesis
+sources:
+  lin_mpris:
+    - io.github.aevahonin.Nemesis
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1578732694777368679"
