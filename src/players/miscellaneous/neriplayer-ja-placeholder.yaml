@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+# FIXME: Remove this placeholder once players can have multiple names
+# Make sure that Music Presence handles the case when a media player disappears
+# which was used as a "represents" option for a third party client.
+
+id: neriplayer-ja-placeholder
+name: 音理音理！
+url: https://neri.kano.kim
+sources:
+  web_domain:
+    - neriplayer.example.com
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1578740323570683936"

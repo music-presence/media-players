@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: neriplayer
+name: NeriPlayer
+url: https://neri.kano.kim
+represents:
+  - neriplayer-ja-placeholder
+  - netease-cloud-music
+  # FIXME "netease-cloud-music" already represents "netease-cloud-music-zh-placeholder"
+  # Music Presence should therefore also show the names of "netease-cloud-music-zh-placeholder",
+  # by recursively getting all names (watch out for loops though). The verification script
+  # should also check for "represents" loops, where two players represent each other.
+  - netease-cloud-music-zh-placeholder
+  - youtube-music
+sources:
+  win_smtc:
+    - moe.ouom.neriplayer.desktop
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1578738459571527791"
