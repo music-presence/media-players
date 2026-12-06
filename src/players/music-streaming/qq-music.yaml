@@ -8,6 +8,7 @@ represents:
 sources:
   win_smtc:
     - QQMusic.exe
+    - Tencent.QQMusic
   mac_bundle:
     - com.tencent.QQMusicMac
   web_domain:
