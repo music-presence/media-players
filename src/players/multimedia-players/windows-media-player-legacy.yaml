@@ -5,6 +5,7 @@ name: Windows Media Player
 url: https://en.wikipedia.org/wiki/Windows_Media_Player
 sources:
   win_smtc:
+    - wmplayer.exe # https://github.com/icyllite/wmp-smtc
     - Discord WMP.exe # https://github.com/T0biasCZe/Windows-Media-Player-Discord-RPC
 attributes:
   pure: false
