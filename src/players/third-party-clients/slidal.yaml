@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: slidal
+name: Slidal
+url: https://github.com/szaaamerik/slidal
+represents:
+  - tidal
+sources:
+  win_smtc:
+    - slidal.exe
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1579177043495624885"
