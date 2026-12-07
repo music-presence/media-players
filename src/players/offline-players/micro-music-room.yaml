@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: micro-music-room
+name: Micro Music Room
+url: https://github.com/idzanhr/micro_music_room-v2_rustical
+sources:
+  win_smtc:
+    - IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!micromusicroom
+    - IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MicroMusicRoom
+    - IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MICROMUSICROOM
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1579590683046453388"
