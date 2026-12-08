@@ -5,6 +5,7 @@ name: AIMP
 url: https://www.aimp.ru
 sources:
   win_smtc:
+    - AIMP
     - AIMP.exe
     - AimpSmtc.exe
     - NimiGames68.AimpSmtc
