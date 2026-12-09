@@ -9,6 +9,9 @@ url: https://astramusic.dev
 sources:
   win_smtc:
     - com.astra.musicplayer
+  lin_mpris:
+    - service: chromium
+      identity: astra
 attributes:
   pure: true
   service: false
