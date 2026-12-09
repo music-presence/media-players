@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: ringomusic
+name: RingoMusic
+url: https://github.com/MedaiP90/RingoMusic
+represents:
+  - apple-music
+sources:
+  lin_mpris:
+    - RingoMusic
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1580169273790304296"
