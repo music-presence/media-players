@@ -5,7 +5,7 @@
 
 id: astra
 name: Astra
-url: https://github.com/boof2015/astra
+url: https://astramusic.dev
 sources:
   win_smtc:
     - com.astra.musicplayer
