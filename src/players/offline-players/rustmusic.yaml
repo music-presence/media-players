@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: rustmusic
+name: RustMusic
+url: https://rustmusic.dev
+sources:
+  win_smtc:
+    - rustmusic.exe
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1582025934612078683"

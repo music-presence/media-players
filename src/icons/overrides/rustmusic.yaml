@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../schemas/internal/gen-overrides.schema.json
+
+label:
+  discord-small-image:
+    from_image: rustmusic.icon.png
+    image_mask: circle
+    image_scale: 0.81
+    background_scale: 0.81
+    background: "#11111f"
