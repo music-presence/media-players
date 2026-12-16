@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: uzumaki
+name: Uzumaki
+url: https://getuzumaki.app
+represents:
+  - apple-music
+sources:
+  lin_mpris:
+    - uzumaki
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1582692877530693683"
