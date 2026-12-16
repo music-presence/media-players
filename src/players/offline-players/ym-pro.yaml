@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: ym-pro
+name: YM Pro
+url: https://github.com/yoneshmurugan/YMProPlayer
+sources:
+  mac_bundle:
+    - com.yonesh.ympro.mac
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1582700433162502235"
