@@ -6,6 +6,8 @@ url: https://www.clementine-player.org
 sources:
   win_smtc:
     - clementine.exe
+  mac_bundle:
+    - org.clementine-player.clementine
   lin_mpris:
     - clementine
 attributes:
