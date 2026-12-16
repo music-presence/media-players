@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: dkompos
+name: Dkompos
+url: https://www.dkompos.com
+sources:
+  mac_bundle:
+    - ai.dkompos.mac
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1582694815882022982"
