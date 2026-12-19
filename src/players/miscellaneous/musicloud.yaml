@@ -7,9 +7,7 @@ name: Musicloud
 url: https://apps.microsoft.com/detail/9p6v0d62d4bq
 sources:
   win_smtc:
-    - 47059JimmyLin.Musicloud_xyw7tsdk3xz7m!APP
     - 47059JimmyLin.Musicloud_xyw7tsdk3xz7m!App
-    - 47059JimmyLin.Musicloud_xyw7tsdk3xz7m!app
 attributes:
   pure: true
   service: false

@@ -319,6 +319,7 @@ def validate_cross_target_invariants(targets: dict[str, ValidationTarget]):
     fluxer_emoji_ids = dict()
     source_platform_ids = defaultdict(dict)
     source_platform_ids_primary = defaultdict(dict)
+    app_user_model_id_case_keys = dict()
     for player_id, target in targets.items():
         if "represents" in target.content:
             for other_id in target.content["represents"]:
@@ -452,6 +453,24 @@ def validate_cross_target_invariants(targets: dict[str, ValidationTarget]):
                             f"because it's already used with other identifying keys "
                             f'by player "{p2}"'
                         )
+                    if source_name == SourceName.WIN_SMTC.value:
+                        # Consumers generate the uppercase and lowercase variants
+                        # after "!" (see api/specification.md), so list only one.
+                        matcher = json.loads(source_matcher)
+                        lowered = core.app_user_model_id_case_key(source_matcher_primary)
+                        if isinstance(matcher, dict):
+                            matcher["app_user_model_id"] = lowered
+                        else:
+                            matcher = lowered
+                        case_key = json.dumps(matcher, sort_keys=True)
+                        if case_key in app_user_model_id_case_keys:
+                            error(
+                                f'Player "{player_id}" lists "{source_matcher_primary}", '
+                                f"a capitalization variant of an identifier of player "
+                                f'"{app_user_model_id_case_keys[case_key]}". '
+                                f'List only one variant of the text after "!"'
+                            )
+                        app_user_model_id_case_keys[case_key] = player_id
                     source_platform_ids[source_name][source_matcher] = player_id
                     source_platform_ids_primary[source_name][source_matcher_primary] = (
                         has_multiple_identifying_keys,

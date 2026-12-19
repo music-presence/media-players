@@ -7,9 +7,7 @@ name: Chillhop
 url: https://chillhop.com
 sources:
   win_smtc:
-    - app.chillhop.com-336B278F_faxm46sd83344!APP
     - app.chillhop.com-336B278F_faxm46sd83344!App
-    - app.chillhop.com-336B278F_faxm46sd83344!app
   web_domain:
     - chillhop.com
     - app.chillhop.com
