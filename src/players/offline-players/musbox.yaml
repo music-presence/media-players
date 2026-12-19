@@ -5,9 +5,7 @@ name: Musbox
 url: https://apps.microsoft.com/detail/9nblggh68lmn
 sources:
   win_smtc:
-    - 15571neosonne.Musbox_qxsn2b5e40q52!app
     - 15571neosonne.Musbox_qxsn2b5e40q52!App
-    - 15571neosonne.Musbox_qxsn2b5e40q52!APP
 attributes:
   pure: true
   service: false

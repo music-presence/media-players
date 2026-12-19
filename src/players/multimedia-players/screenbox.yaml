@@ -5,9 +5,7 @@ name: Screenbox
 url: https://github.com/huynhsontung/Screenbox
 sources:
   win_smtc:
-    - 18496Starpine.Screenbox_rm8wvch11q4my!app
     - 18496Starpine.Screenbox_rm8wvch11q4my!App
-    - 18496Starpine.Screenbox_rm8wvch11q4my!APP
 attributes:
   pure: false
   service: false

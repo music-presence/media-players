@@ -58,6 +58,12 @@ def duplicates(items, window=lambda a: a) -> set[str]:
     return set(x for x in items if window(x) in s or s.add(window(x)))
 
 
+def app_user_model_id_case_key(identifier: str) -> str:
+    """Lowercases the text after "!", whose case variants consumers generate."""
+    prefix, separator, suffix = identifier.partition("!")
+    return prefix + separator + suffix.lower()
+
+
 @contextlib.contextmanager
 def timed():
     class Timer:
