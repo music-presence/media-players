@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+# NOTE This is a client for YouTube, but it specifically is advertised as a
+# music player, so it should be safe to label it as "pure".
+
+id: ymusic
+name: YMusic
+url: https://ymusic.io
+represents:
+  - youtube
+  - youtube-music
+sources:
+  mac_bundle:
+    - io.ymusic.desktop
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1584252987709071502"
