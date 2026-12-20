@@ -8,6 +8,8 @@ represents:
 sources:
   win_smtc:
     - ytm-rs.exe
+  lin_mpris:
+    - ytm_rs
 attributes:
   pure: true
   service: false
