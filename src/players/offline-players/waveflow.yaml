@@ -6,6 +6,7 @@ url: https://waveflow.app
 sources:
   win_smtc:
     - app.waveflow
+    - waveflow.exe
 attributes:
   pure: true
   service: false
