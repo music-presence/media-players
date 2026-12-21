@@ -8,6 +8,8 @@ represents:
 sources:
   win_smtc:
     - scratter.app
+  lin_mpris:
+    - scratter
 attributes:
   pure: true
   service: false
