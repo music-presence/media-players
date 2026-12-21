@@ -5,6 +5,7 @@ label:
     from_image: xebrine.transparent.png
   discord-small-image:
     from_image: xebrine.transparent.png
+    image_scale: 1.3
   discord-application-logo:
     from_image: xebrine.transparent.png
   tray-menu:
