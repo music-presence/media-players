@@ -1,5 +1,8 @@
 # yaml-language-server: $schema=../../schemas/internal/gen-overrides.schema.json
 
+global:
+  image_mask: circle
+  output_shape: circle
 label:
   discord-large-image:
     from_image: xebrine.transparent.png
@@ -8,6 +11,3 @@ label:
     image_scale: 1.3
   discord-application-logo:
     from_image: xebrine.transparent.png
-  tray-menu:
-    image_mask: square
-    output_shape: square
