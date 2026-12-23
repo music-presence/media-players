@@ -5,9 +5,7 @@ name: Energy Media Player
 url: https://apps.microsoft.com/detail/9p9zh5fl1bfk
 sources:
   win_smtc:
-    - 6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!app
     - 6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!App
-    - 6615IvanDimitrov89.EnergyPlayer_1gdjqnh0agk8c!APP
 attributes:
   pure: false
   service: false

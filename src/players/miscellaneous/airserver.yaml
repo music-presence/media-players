@@ -5,9 +5,7 @@ name: AirServer
 url: https://www.airserver.com
 sources:
   win_smtc:
-    - F3F176BD.AirServer_p8qzvses5c8me!airserver.desktop
     - F3F176BD.AirServer_p8qzvses5c8me!AirServer.Desktop
-    - F3F176BD.AirServer_p8qzvses5c8me!AIRSERVER.DESKTOP
 attributes:
   pure: false
   service: false

@@ -5,9 +5,7 @@ name: Micro Music Room
 url: https://github.com/idzanhr/micro_music_room-v2_rustical
 sources:
   win_smtc:
-    - IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!micromusicroom
     - IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MicroMusicRoom
-    - IdzanMarko.MicroMusicRoom_6kpxqn9n93b1g!MICROMUSICROOM
 attributes:
   pure: true
   service: false
