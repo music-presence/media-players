@@ -5,9 +5,7 @@ name: Netflix
 url: https://www.netflix.com
 sources:
   win_smtc:
-    - 4DF9E0F8.Netflix_mcm4njqhnhss8!netflix.app
     - 4DF9E0F8.Netflix_mcm4njqhnhss8!Netflix.App
-    - 4DF9E0F8.Netflix_mcm4njqhnhss8!NETFLIX.APP
   web_domain:
     - netflix.com
 attributes:

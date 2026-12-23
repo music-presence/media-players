@@ -230,20 +230,17 @@ can have different capitalizations of the text after the `!` symbol:
 - `AppleInc.AppleMusicWin_nzyj5cx40ttqa!App`
 - `AppleInc.AppleMusicWin_nzyj5cx40ttqa!app`
 
-Media player identifiers that contain a `!` character
-and that have a string of length 1 or longer after it
-must be processed by converting that string after the exclamation mark
-to uppercase, title case and lowercase
-and compare the resulting identifiers as well,
-next to the original one.
-This makes it sufficient to only list one variant.
+All of these variants are listed in `players.json`,
+so no preprocessing is required.
 
-The title case variant must be the one that is listed
-and then converted to uppercase and lowercase,
-as some identifiers may be capitalized in a certain way
-that can't be restored from the uppercase or lowercase variant,
+The YAML definitions must only list one variant,
+the uppercase and lowercase variants are generated from it by the build scripts.
+Maintainers should list the title case variant whenever there is one,
+as it can't be restored from the uppercase or lowercase variant,
 e.g. `!Microsoft.ZuneMusic`
 in `Microsoft.ZuneMusic_8wekyb3d8bbwe!Microsoft.ZuneMusic`.
+Some identifiers have no title case variant, e.g. `!tidal` and `!TIDAL`.
+In that case the lowercase or uppercase variant should be listed instead.
 
 #### App bundle identifier on Mac
 

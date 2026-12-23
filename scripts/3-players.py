@@ -93,6 +93,17 @@ def get_output_file(subset: Optional[Subset] = None, minified=False):
     return os.path.join(OUT_PLAYERS_DIRECTORY, filename)
 
 
+def expand_app_user_model_ids(matchers: list) -> list:
+    result = []
+    for matcher in matchers:
+        if isinstance(matcher, dict):
+            for variant in core.app_user_model_id_variants(matcher["app_user_model_id"]):
+                result.append({**matcher, "app_user_model_id": variant})
+        else:
+            result.extend(core.app_user_model_id_variants(matcher))
+    return result
+
+
 def generate(root: str, player: Optional[str] = None, subset: Optional[Subset] = None):
     output_filename = get_output_file(subset, False)
     log(f"Compiling {pathlib.Path(output_filename).name}")
@@ -122,6 +133,9 @@ def generate(root: str, player: Optional[str] = None, subset: Optional[Subset] =
                 continue  # nothing to include, skip
             for source_name in source_names - to_include:
                 del content["sources"][source_name]
+        sources = content["sources"]
+        if "win_smtc" in sources:
+            sources["win_smtc"] = expand_app_user_model_ids(sources["win_smtc"])
         result["players"].append(content)
         total += 1
         if player not in icons:
