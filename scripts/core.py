@@ -67,7 +67,7 @@ def app_user_model_id_case_key(identifier: str) -> str:
 def app_user_model_id_variants(identifier: str) -> list[str]:
     """The identifier and its variants with the text after "!" in upper/lowercase."""
     prefix, separator, suffix = identifier.partition("!")
-    variants = [suffix, suffix.upper(), suffix.lower()]
+    variants = [suffix.lower(), suffix, suffix.upper()]
     return [prefix + separator + v for v in dict.fromkeys(variants)]
 
 
