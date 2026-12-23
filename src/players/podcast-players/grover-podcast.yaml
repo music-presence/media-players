@@ -5,9 +5,7 @@ name: Grover Podcast
 url: https://groverpodcasts.com
 sources:
   win_smtc:
-    - 14610MatheusI.M.GroovePodcast_jx8kt06yv8vw6!app
     - 14610MatheusI.M.GroovePodcast_jx8kt06yv8vw6!App
-    - 14610MatheusI.M.GroovePodcast_jx8kt06yv8vw6!APP
 attributes:
   pure: true
   service: false

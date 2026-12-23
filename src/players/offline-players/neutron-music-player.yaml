@@ -8,9 +8,7 @@ represents:
 sources:
   win_smtc:
     - neutronmp.exe
-    - NeutronCodeLimited.NeutronMusicPlayer_63vf3jxagy284!app
     - NeutronCodeLimited.NeutronMusicPlayer_63vf3jxagy284!App
-    - NeutronCodeLimited.NeutronMusicPlayer_63vf3jxagy284!APP
 attributes:
   pure: true
   service: false

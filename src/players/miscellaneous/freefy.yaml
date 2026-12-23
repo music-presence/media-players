@@ -10,9 +10,7 @@ name: Freefy
 url: https://freefy.app
 sources:
   win_smtc:
-    - freefy.app-D0AFEF82_k2e4xhrwjmg1j!APP
     - freefy.app-D0AFEF82_k2e4xhrwjmg1j!App
-    - freefy.app-D0AFEF82_k2e4xhrwjmg1j!app
     - electron.app.Freefy
   web_domain:
     - freefy.app
