@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: disneyplus
+name: Disney+
+url: https://www.disneyplus.com
+sources:
+  win_smtc:
+    - Disney.37853FC22B2CE_6rarf9sa4v8jt!App
+  web_domain:
+    - disneyplus.com
+attributes:
+  pure: false
+  service: true
+content:
+  - video
+  - audio
+extra:
+  discord_application_id: "1586331811288588309"
