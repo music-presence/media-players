@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: nimbus
+name: Nimbus
+url: https://github.com/Dearonski/Nimbus
+represents:
+  - soundcloud
+sources:
+  mac_bundle:
+    - io.github.dearonski.Nimbus
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1586336321981644911"
