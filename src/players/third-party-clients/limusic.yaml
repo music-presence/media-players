@@ -9,6 +9,7 @@ sources:
   win_smtc:
     - com.limusic.desktop
     - limusic-app.exe
+    - limusic-native.exe
 attributes:
   pure: true
   service: false
