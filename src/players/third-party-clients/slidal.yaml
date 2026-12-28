@@ -8,6 +8,8 @@ represents:
 sources:
   win_smtc:
     - slidal.exe
+  mac_bundle:
+    - io.github.szaaamerik.slidal
 attributes:
   pure: true
   service: false
