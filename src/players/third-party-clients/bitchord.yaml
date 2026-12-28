@@ -2,6 +2,7 @@
 
 id: bitchord
 name: BitChord
+# FIXME This URL 404's right now
 url: https://github.com/jackychan4891/BitChord-PC-Continued
 represents:
   - youtube-music
