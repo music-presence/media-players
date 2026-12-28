@@ -8,6 +8,9 @@ represents:
 sources:
   win_smtc:
     - bitchord.exe
+  lin_mpris:
+    - service: chromium
+      identity: "@bitchord/desktop"
 attributes:
   pure: true
   service: false
