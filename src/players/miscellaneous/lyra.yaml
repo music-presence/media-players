@@ -9,6 +9,8 @@ sources:
     - AlessandroGerelli.LyraMusic_6tzwxm0crfkde!lyramusic
     - AlessandroGerelli.LyraMusic_6tzwxm0crfkde!LyraMusic
     - AlessandroGerelli.LyraMusic_6tzwxm0crfkde!LYRAMUSIC
+  mac_bundle:
+    - com.musicapp.lyra
 attributes:
   pure: true
   service: false
