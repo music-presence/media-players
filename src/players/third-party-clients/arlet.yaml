@@ -7,6 +7,7 @@ represents:
   - apple-music
 sources:
   win_smtc:
+    - run.rosie.arlet
     - arlet.exe
 attributes:
   pure: true
