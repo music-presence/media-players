@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: apple-music-rust
+name: Apple Music Rust
+url: https://github.com/cheditx/apple-music-rust
+represents:
+  - apple-music
+sources:
+  win_smtc:
+    - apple-music-rust-windows-x64.exe
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1588202651688898570"
