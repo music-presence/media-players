@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schemas/player.schema.json
+
+id: spotless
+name: Spotless
+url: https://opena.tech/spotless
+represents:
+  - spotify
+sources:
+  win_smtc:
+    - Spotless.exe
+attributes:
+  pure: true
+  service: false
+content:
+  - audio
+  - audio_music
+extra:
+  discord_application_id: "1588913325897547936"
