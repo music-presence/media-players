@@ -8,6 +8,7 @@ represents:
 sources:
   win_smtc:
     - Spotless.exe
+    - app.spotless.desktop
 attributes:
   pure: true
   service: false
